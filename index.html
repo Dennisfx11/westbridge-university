@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Westbridge University</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header>
+        <div class="container">
+            <p class="logo">Westbridge University</p>
+            <nav aria-label="Primary navigation">
+                <a href="#home">Home</a>
+                <a href="#programmes">Programmes</a>
+                <a href="#departments">Departments</a>
+                <a href="#admissions">Admissions</a>
+                <a href="#apply">Apply</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section id="home" class="home">
+            <div class="container">
+                <h1>Welcome to Westbridge University</h1>
+                <p>
+                    Discover quality academic programmes, develop your skills, and prepare
+                    for a successful future. At Westbridge University, learning opens doors
+                    to new opportunities.
+                </p>
+                <a href="#programmes" class="button">Explore Programmes</a>
+            </div>
+        </section>
+
+        <section id="programmes" class="section">
+            <div class="container">
+                <h2>Academic Programmes</h2>
+                <p>
+                    Westbridge University offers undergraduate programmes designed to build
+                    practical and theoretical skills.
+                </p>
+
+                <div class="search-box">
+                    <label for="searchInput">Search for a programme</label>
+                    <input type="text" id="searchInput" placeholder="e.g. Information Technology, Accounting">
+                    <p id="searchMessage" aria-live="polite"></p>
+                </div>
+
+                <div id="programmeList">
+                    <article class="programme">
+                        <h3>BSc Information Technology</h3>
+                        <p>Computer systems, networking, web development, databases, and IT management.</p>
+                    </article>
+                    <article class="programme">
+                        <h3>BSc Computer Science</h3>
+                        <p>Programming, software development, algorithms, computer architecture, and problem-solving.</p>
+                    </article>
+                    <article class="programme">
+                        <h3>BSc Business Administration</h3>
+                        <p>Business management, entrepreneurship, organisational behaviour, and operations.</p>
+                    </article>
+                    <article class="programme">
+                        <h3>BSc Accounting</h3>
+                        <p>Financial accounting, auditing, taxation, budgeting, and financial reporting.</p>
+                    </article>
+                    <article class="programme">
+                        <h3>BSc Marketing</h3>
+                        <p>Marketing strategies, consumer behaviour, advertising, market research, and communication.</p>
+                    </article>
+                    <article class="programme">
+                        <h3>BSc Information Systems</h3>
+                        <p>Database management, business systems, systems analysis, and enterprise technology.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="departments" class="section">
+            <div class="container">
+                <h2>Our Departments</h2>
+                <p>Academic departments supporting teaching, labs, and research.</p>
+
+                <div class="department">
+                    <h3>Department of Information Technology</h3>
+                    <p>Computer networks, IT administration, web development, and database systems.</p>
+                </div>
+                <div class="department">
+                    <h3>Department of Computer Science</h3>
+                    <p>Programming, software engineering, algorithms, and computer systems.</p>
+                </div>
+                <div class="department">
+                    <h3>Department of Business Studies</h3>
+                    <p>Business administration, marketing, entrepreneurship, and management.</p>
+                </div>
+                <div class="department">
+                    <h3>Department of Accounting and Finance</h3>
+                    <p>Financial accounting, auditing, taxation, and financial management.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="admissions" class="section">
+            <div class="container">
+                <h2>Admissions</h2>
+                <p>
+                    Applicants must satisfy general entry standards and programme-specific
+                    requirements.
+                </p>
+
+                <h3>1. WASSCE Applicants</h3>
+                <ul>
+                    <li>At least six subjects (three core, three electives).</li>
+                    <li>Credit passes (A1–C6) in English Language, Core Mathematics, and Integrated Science.</li>
+                    <li>Credit passes (A1–C6) in three relevant elective subjects.</li>
+                </ul>
+
+                <h3>2. Programme-Specific Requirements</h3>
+                <div class="programme-requirements">
+                    <div class="requirements-heading">
+                        <h4>Programme Entry Guide</h4>
+                        <p>Recommended elective subjects by programme</p>
+                    </div>
+
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Academic Programme</th>
+                                    <th scope="col">Required Elective Subjects</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>BSc Information Technology</td>
+                                    <td>Elective Mathematics and relevant science or computing subjects.</td>
+                                </tr>
+                                <tr>
+                                    <td>BSc Computer Science</td>
+                                    <td>Elective Mathematics and relevant science or computing subjects.</td>
+                                </tr>
+                                <tr>
+                                    <td>BSc Business Administration</td>
+                                    <td>Business Management, Economics, Accounting, or relevant business subjects.</td>
+                                </tr>
+                                <tr>
+                                    <td>BSc Accounting</td>
+                                    <td>Accounting, Business Management, Economics, or Elective Mathematics.</td>
+                                </tr>
+                                <tr>
+                                    <td>BSc Marketing</td>
+                                    <td>Business Management, Economics, Geography, or business subjects.</td>
+                                </tr>
+                                <tr>
+                                    <td>BSc Information Systems</td>
+                                    <td>Elective Mathematics, Economics, Business Management, or computing subjects.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p class="requirements-note">
+                        Note: Final combinations follow university admissions policy.
+                    </p>
+                </div>
+
+                <h3>3. Diploma, HND &amp; Mature Applicants</h3>
+                <ul>
+                    <li><strong>Diploma / HND:</strong> Recognised certificate, transcripts, and relevant background.</li>
+                    <li><strong>Mature:</strong> At least 25 years old, relevant experience, entrance exam, and interview.</li>
+                </ul>
+
+                <h3>4. Application Procedure &amp; Documents</h3>
+                <ol>
+                    <li>Obtain and complete the application form.</li>
+                    <li>Verify programme requirements and attach transcripts/certificates.</li>
+                    <li>Submit for review and await the admissions decision.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="apply" class="section">
+            <div class="container">
+                <h2>Programme Application</h2>
+                <p>Complete the form below to submit your undergraduate application request.</p>
+
+                <form id="applicationForm" novalidate>
+                    <fieldset>
+                        <legend>1. Applicant Details</legend>
+
+                        <div class="form-group">
+                            <label for="applicantName">Full Name</label>
+                            <input type="text" id="applicantName" maxlength="80" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="applicantEmail">Email Address</label>
+                            <input type="email" id="applicantEmail" maxlength="254" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="applicantPhone">Phone Number</label>
+                            <input type="tel" id="applicantPhone" maxlength="20" placeholder="e.g. 024 000 0000" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="dateOfBirth">Date of Birth</label>
+                            <input type="date" id="dateOfBirth" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guardianPhone">Guardian / Emergency Contact</label>
+                            <input type="text" id="guardianPhone" maxlength="80" placeholder="Name and phone number" required>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>2. Academic Background</legend>
+
+                        <div class="form-group">
+                            <label for="entryRoute">Entry Route</label>
+                            <select id="entryRoute" required>
+                                <option value="">Select entry route</option>
+                                <option value="WASSCE">WASSCE Applicant</option>
+                                <option value="Diploma/HND">Diploma / HND Holder</option>
+                                <option value="Mature">Mature Applicant (25+)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="previousSchool">Previous School / Institution</label>
+                            <input type="text" id="previousSchool" maxlength="120" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="completionYear">Year of Completion</label>
+                            <input type="number" id="completionYear" min="1990" max="2026" placeholder="e.g. 2025" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="applicantNotes">Results Summary / Notes</label>
+                            <textarea id="applicantNotes" rows="3" maxlength="500" placeholder="e.g. WASSCE aggregate or HND class"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>3. Programme Choices &amp; Declaration</legend>
+
+                        <div class="form-group">
+                            <label for="programmeSelect">First Choice Programme</label>
+                            <select id="programmeSelect" required>
+                                <option value="">Select first choice</option>
+                                <option value="BSc Information Technology">BSc Information Technology</option>
+                                <option value="BSc Computer Science">BSc Computer Science</option>
+                                <option value="BSc Business Administration">BSc Business Administration</option>
+                                <option value="BSc Accounting">BSc Accounting</option>
+                                <option value="BSc Marketing">BSc Marketing</option>
+                                <option value="BSc Information Systems">BSc Information Systems</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="secondChoiceSelect">Second Choice Programme</label>
+                            <select id="secondChoiceSelect" required>
+                                <option value="">Select second choice</option>
+                                <option value="BSc Information Technology">BSc Information Technology</option>
+                                <option value="BSc Computer Science">BSc Computer Science</option>
+                                <option value="BSc Business Administration">BSc Business Administration</option>
+                                <option value="BSc Accounting">BSc Accounting</option>
+                                <option value="BSc Marketing">BSc Marketing</option>
+                                <option value="BSc Information Systems">BSc Information Systems</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="intakeSession">Preferred Session</label>
+                            <select id="intakeSession" required>
+                                <option value="">Select session</option>
+                                <option value="Regular">Regular (Weekday)</option>
+                                <option value="Evening">Evening</option>
+                                <option value="Weekend">Weekend</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="declaration" required>
+                            <label for="declaration">I confirm that the details provided above are accurate and complete.</label>
+                        </div>
+                    </fieldset>
+
+                    <button type="submit">Submit Application</button>
+                    <p id="applicationMessage" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2>About Westbridge University</h2>
+                <p>
+                    Westbridge University focuses on practical education, research, and
+                    career readiness.
+                </p>
+                <h3>Vision &amp; Mission</h3>
+                <p>To deliver accessible, industry-relevant higher education and ethical leadership.</p>
+                <h3>Core Values</h3>
+                <ul>
+                    <li>Academic excellence</li>
+                    <li>Integrity and accountability</li>
+                    <li>Innovation and teamwork</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <p>Send an enquiry about programmes or admissions.</p>
+
+                <form id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" maxlength="80" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" maxlength="254" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" maxlength="100" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" rows="5" maxlength="1000" required></textarea>
+                    </div>
+
+                    <button type="submit">Submit Message</button>
+                    <p id="formMessage" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Westbridge University</p>
+            <p>&copy; <span id="year"></span> All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
